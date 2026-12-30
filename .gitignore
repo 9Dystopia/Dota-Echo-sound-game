@@ -55,3 +55,4 @@ node_modules/
 !/multiplayer/room.mjs
 !/multiplayer/catalog.json
 !/multiplayer/wrangler.jsonc
+!/wrangler.toml

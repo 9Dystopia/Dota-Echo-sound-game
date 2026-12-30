@@ -181,7 +181,7 @@ function select(h,slot=focus){
 }
 function submit(skip=false){
  if(answered){
-   if(friend){start('chameleon',true);return}
+   if(friend){home();riddleWorkshop();return}
    if(stake()?wheelOver():round>=10){finish();return}
    round++;newRound();return;
  }
@@ -433,4 +433,3 @@ function init(){
    .finally(()=>{controls.forEach(el=>el.disabled=false);collection();if(mode)render();readQuestion()});
 }
 init();
-

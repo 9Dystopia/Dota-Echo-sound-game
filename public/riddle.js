@@ -25,7 +25,7 @@ function readQuestion(value=location.hash){
 addEventListener('hashchange',()=>readQuestion());
 function enterQuestion(){
  openBox('Загадка друга','<p>Вставь ссылку или код из Dota Echo.</p><input id="invite" autocomplete="off" placeholder="#echo=…"><button id="accept" class="gold">Открыть</button>');
- $('accept').onclick=()=>{const t=$('invite').value.trim();readQuestion(t.includes('#echo=')?t:'#echo='+t)};
+ $('accept').onclick=()=>{const t=$('invite').value.trim();if(t.includes('#riddle='))return readRiddle(t.slice(t.indexOf('#riddle=')));readQuestion(t.includes('#echo=')?t:'#echo='+t)};
 }
 function shareQuestion(){
  const q=puzzle,code='#echo='+toCode(q),link=location.href.split('#')[0]+code;

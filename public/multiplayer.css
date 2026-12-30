@@ -1,0 +1,176 @@
+body.inNet{overflow:hidden}body.inNet>header,body.inNet>main,body.inNet>footer,body.inNet #dock{display:none!important}body.inNet #message{z-index:99}
+#network{position:fixed;inset:0;overflow:auto;z-index:80;color:var(--cream);background:linear-gradient(#07101be8,#090d17f8),url(assets/thrones.png) center/cover fixed;--green:#81e3c4;--dim:#aebace;--edge:#405069}
+#network h1,#network h2,#network h3,.nnBanner b,.nnBrand,.nnDoors strong,.netTop>b,.nnReady strong{font:700 28px/1.08 Pixel,monospace}
+#network h1{font-size:clamp(32px,4vw,52px);margin:12px 0}
+#network small{display:block;line-height:1.5;color:var(--dim)}
+#network input,#network select{display:block;width:100%;margin-top:7px;padding:10px 12px;background:#090f1b;color:var(--cream);border:1px solid #43516a;border-radius:2px;min-width:0}
+#network label{display:block;color:var(--dim);font-size:14px;min-width:0}
+#network .nb,.nnSlots button,.nnEndings button,.nnEvents button,.nnStages button{background:#1d2b41;border:1px solid var(--edge);padding:10px 14px;min-height:40px;clip-path:var(--cut);font-weight:600}
+#network button:hover:not(:disabled){filter:brightness(1.24);color:#ffce79}
+#network button:active:not(:disabled){transform:translateY(2px)}
+#network button:disabled:not([data-net-hero]){opacity:.5}
+#network .primary,#network .golden{font:700 22px Pixel;min-height:46px;background:linear-gradient(#378479 0 7%,#175649 7% 90%,#0f3737 90%);border-color:#6bbaa2;color:#fff2ce;padding:10px 26px}
+#network .golden{background:linear-gradient(#ffdc8e 0 7%,#efb360 7% 90%,#a76531 90%);color:#201a1b;border-color:#f7c177}
+#network .golden:hover{color:#301900!important}
+.nnGate,.nnEntry{min-height:100dvh;text-align:center;padding:32px 4vw;display:flex;flex-direction:column;justify-content:center;align-items:center;background:linear-gradient(#080e1e6b,#090e1b40 55%,#080d19b3),url(assets/thrones.png) center/cover}
+#network .nnBrand{font-size:36px;display:flex;align-items:center;gap:8px;margin-bottom:clamp(32px,7vh,85px)}
+.nnBrand img{width:45px}.nnBrand b,.netTop>b{color:var(--gold)}
+#network .nnGate h1{font-size:clamp(42px,6vw,82px);text-shadow:0 5px #442222;letter-spacing:.025em;margin:12px 0 35px}
+#network .nnGate>small,.nnSideTitle,.nnLine{font-weight:bold;letter-spacing:.15em;color:var(--gold);font-size:13px}
+.nnDoors{display:grid;grid-template-columns:1fr 1fr;gap:22px;width:min(800px,100%)}
+#network .nnDoors .nb{position:relative;isolation:isolate;flex-direction:column;gap:13px;min-height:265px;background:#0c131ff7;border:2px solid #698384;box-shadow:inset 0 0 0 4px #101923,inset 0 0 0 5px #485062;transition:transform .25s;overflow:hidden}
+#network .nnDoors button:before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(transparent,#0c1724 67%),url(assets/valley.png) center 40%/cover;opacity:.67}
+#network .nnDoors .nnMulti:before{background-image:linear-gradient(transparent,#1d1619 67%),url(assets/tavern.png)}
+#network .nnDoors .nnMulti{border-color:#ad774e}
+#network .nnDoors button:hover{transform:translateY(-5px)}
+.nnDoors i{height:70px;margin-bottom:8px;filter:drop-shadow(0 4px 4px #060919)}
+.nnDoors i>*{width:70px;height:70px;image-rendering:pixelated}
+.nnDoors span{font-weight:400;color:#d8e0ee}.nnDoors b{color:var(--green)}.nnMulti b{color:var(--gold)}
+.nnLink{margin:28px 0 6px;color:#ffdb9c;font-weight:600}
+.nnBox,.nnSide,.nnPicker{background:linear-gradient(130deg,#192438fa,#101724fa);border:1px solid #495771;clip-path:var(--cut);padding:22px;box-shadow:inset 0 0 0 4px #101724,inset 0 0 0 5px #323d50}
+.nnEntry .nnBox{max-width:570px;width:100%;padding:0;text-align:left}
+.nnEntry section{padding:26px 30px;text-align:center}
+.nnEntry label{text-align:left}.nnEntry .golden{width:100%}.nnJoin,.nnProfile,.nnFilter,.nnReady,.nnLine,.netTop,.nnAudio,.nnReveal,.nnEvents,.nnSlots{display:flex;align-items:center;gap:12px}
+.nnJoin{margin-top:16px;align-items:end}.nnJoin label{flex:1}.nnDivider{color:#a9adc1;margin:12px auto}
+#netError,#nnStatus{color:#ffb58f;margin-top:10px;line-height:1.45}
+.nnShell{max-width:1360px;margin:auto;padding:12px 24px 30px}
+.netTop{flex-wrap:wrap;padding:6px 0 14px;border-bottom:1px solid #34415b}
+.netTop span{color:var(--green);margin-left:auto;font:bold 21px monospace;letter-spacing:3px}
+.nnBanner{height:175px;display:flex;align-items:end;justify-content:center;position:relative;background:linear-gradient(transparent 45%,#0a0f1bd6),url(assets/tavern.png) center 49%/cover;border:1px solid #805a38;clip-path:var(--cut);overflow:hidden}
+#network .nnBanner b{font-size:36px;text-shadow:0 3px #29141b,0 0 12px #000;margin:0 0 12px}
+.nnBanner i{position:absolute;left:54%;bottom:40%;color:#ffd076;animation:nnEmber 3s steps(20) infinite;text-shadow:-16px 29px #ffae54,17px 5px #f78b49}
+.nnWide{height:clamp(155px,24vh,280px);margin:0 auto 16px;background-position:center 47%}
+.nnLayout{display:grid;grid-template-columns:260px minmax(0,1fr);gap:16px;align-items:start}
+.nnSide{position:sticky;top:6px;padding:15px;z-index:2}
+.nnSideTitle,.nnFilter,.nnLine,.nnReady{justify-content:space-between}
+.nnSideTitle{display:flex;margin:6px 0 15px}
+.netPlayer{display:flex;align-items:center;gap:7px;border:1px solid #314059;padding:9px 6px;background:#0b1423;margin-top:6px}
+.netPlayer i{color:#92a4be;font:16px monospace}.netPlayer .face,.nnScroll .face{width:48px;height:43px}.netPlayer>div{min-width:0;flex:1}.netPlayer b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.netPlayer strong{color:var(--gold);font-size:14px}.isReady strong,.isReady small{color:#88efc3!important}
+.netTurn{border-color:#ffca74;background:#472d19;animation:nnPulse 1.5s steps(6) infinite}.netTurn i{color:#ffc35f;animation:nnArrow .6s alternate infinite}
+.nnPanels,.nnPair,.nnEndings{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.nnPanels .nnBox{display:flex;flex-direction:column;gap:13px}
+.nnPanels p,.nnStage p{font-size:14px;color:#ced6e2;line-height:1.55}
+.nnPanels .nb{margin-top:auto}.nnProfile .face{width:94px;height:61px}.nnProfile label{flex:1}
+#network .nnFilter input{width:50%;margin:0;padding:6px}
+.netAvatars{display:grid;grid-template-columns:repeat(auto-fill,minmax(57px,1fr));gap:4px;height:158px;overflow:auto;align-content:start}
+.netAvatars button{border:2px solid transparent}.netAvatars .face{width:100%;height:auto;aspect-ratio:1.65}
+#network [aria-pressed=true]{border-color:var(--gold);color:var(--gold);background-color:#453321}
+.nnReady{padding:16px 4px}.nnReady strong{font-size:22px}
+.nnStage{text-align:center}.nnStage>.nb,.nnBet>.nb{margin:8px}.nnLine{letter-spacing:.06em}
+.nnLine .late{color:#ff9372}
+.nnAudio{justify-content:center;margin:16px auto;text-align:left}
+#network .playRune{font:28px monospace;width:68px;height:68px;color:#ffc167;background:#3e2e24;border:2px solid #eeae5a}
+.playRune.playing{animation:nnPulse .7s infinite}
+.nnSlots,.nnEvents,.nnReveal{justify-content:center;margin:16px auto;flex-wrap:wrap}
+.nnSlots button{width:min(260px,100%);height:72px;text-align:left;transition:transform .2s}
+.nnSlots span b{display:block;color:#f3f4fa}.nnSlots .face{width:70px;height:48px}
+.nnDrag .nnSlots{position:relative;z-index:5}.nnDrag .nnSlots button{transform:scale(1.06);filter:brightness(1.5);box-shadow:0 0 18px gold}
+.nnDrag:after{content:'';position:fixed;inset:0;background:#020510aa;pointer-events:none;z-index:3}
+.nnDrag .nnStage{clip-path:none}
+.nnPicker{margin-top:14px;padding:14px}
+.netRoster{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;max-height:54vh;overflow:auto}
+#network .netRoster h3{font-size:20px;position:sticky;top:0;z-index:1;padding:10px 0;background:#121d2f;color:#ffb79b}
+#network .netRoster section:nth-child(2) h3{color:#9be797}#network .netRoster section:nth-child(3) h3{color:#9ccfff}#network .netRoster section:nth-child(4) h3{color:#ded2f3}
+.netRoster button{display:flex;width:100%;justify-content:flex-start;margin:3px 0;background:#1a293e;text-align:left;font-size:13px}
+.netRoster button:hover:not(:disabled){background:#544136}
+.netRoster button:hover:not(:disabled):after{content:'›';margin-left:auto;padding-right:8px}
+.netRoster .face{width:54px;height:34px}
+.nnReveal .face{width:140px;height:80px;margin-bottom:6px}
+.nnEndings{max-width:750px;margin:20px auto}.nnEndings button{font-size:19px;min-height:96px}
+.nnStages{display:flex;gap:4px;margin:15px auto;max-width:640px}.nnStages>*{flex:1;display:grid;padding:10px 3px;background:#101928;border:1px solid #324359}.nnStages b{display:block}
+.nnBet input{accent-color:#f4be61;max-width:650px;margin:auto}
+.nnScroll{background:url(assets/parchment.png) center/100% 100% no-repeat;position:relative;height:min(92dvh,980px);width:min(100%,820px);margin:auto;filter:drop-shadow(0 14px 30px #000a);animation:unroll .65s ease-out}
+.nnScroll>div{position:absolute;inset:15% 16% 19%;overflow:auto;color:#482413;text-align:center;scrollbar-color:#895727 transparent;scrollbar-width:thin}
+#network .nnScroll small{color:#69361f}#network .nnScroll h1{margin:4px 0;font-size:34px}
+.nnScroll article{display:flex;text-align:left;align-items:center;border-top:1px dashed #80532f;padding:11px 0;gap:10px;animation:inkRise .5s both}
+.nnScroll p{font-size:14px;line-height:1.45}.nnScroll summary{cursor:pointer;font-weight:700}.nnScroll details{margin:12px auto}
+#network .nnScroll .nb{margin:8px 0}
+#rwLine{width:100%;min-width:0}#modal .workshop select,#modal .workshop input{display:block;max-width:100%;width:100%;padding:9px;background:#101a29;border:1px solid #485471;color:#ffedca;margin:5px 0 12px}
+#modal .workshop button{padding:8px}#modal .workshop .gold{margin-top:16px}
+@keyframes nnEmber{to{transform:translate(-20px,-85px);opacity:0}}
+@keyframes nnPulse{50%{box-shadow:inset 0 0 18px #ffac504d;filter:brightness(1.2)}}
+@keyframes nnArrow{to{transform:translateX(4px)}}
+@media(max-width:1050px){.nnLayout{grid-template-columns:1fr}.nnSide{position:static;padding:10px}.nnPlayers{display:flex;overflow:auto;gap:6px}.netPlayer{min-width:192px;flex:auto}.nnSideTitle{margin:0}.netTop{gap:6px}.nnShell{padding:10px}.netTop>b{display:none}.netTop span{margin:0 auto 0 0}}
+@media(max-width:800px){#netNav{font-size:12px}.nnPanels,.netRoster{grid-template-columns:repeat(2,minmax(0,1fr))}.nnPanels{grid-template-columns:1fr}.nnReady{position:sticky;bottom:0;background:#0b1423;z-index:5;padding:10px}.nnReady strong{font-size:18px}.nnReady .nb{flex-shrink:0}.nnReady small{font-size:11px}.nnBox{padding:15px}.netTop .nb{font-size:12px!important;padding:8px!important}.nnStage h1{font-size:26px!important}.nnStages button{padding:6px 2px!important}.nnEndings button{font-size:15px}.nnSlots button{width:46%;height:auto;padding:7px;flex-wrap:wrap}.nnSlots button:only-child{width:100%}.netRoster .face{width:40px;height:32px}.netRoster button{font-size:11px;gap:5px}.nnGate .nnBrand{margin-bottom:20px}.nnDoors{grid-template-columns:1fr;max-width:410px;gap:12px}#network .nnDoors .nb{min-height:175px;gap:7px}.nnDoors i,.nnDoors i>*{height:44px;width:44px}.nnDoors span{font-size:13px}.nnGate .nnLink{margin-top:14px}.nnScroll{height:85dvh;width:115%;margin-left:-7.5%}.nnMain{min-width:0;overflow:hidden}.nnScroll p{font-size:12px}}
+@media(prefers-reduced-motion:reduce){#network *{animation:none!important;transition:none!important}}
+
+
+.nnMain,.nnSide,.nnPlayers,.nnDoors .nb,.nnBox,.nnPair>*{min-width:0}
+.nnLayout{overflow-wrap:anywhere}
+#network .nnScroll h1{color:#5d301a;text-shadow:0 2px #ffdf97}
+.nnScroll article:nth-of-type(2){animation-delay:.1s}.nnScroll article:nth-of-type(n+3){animation-delay:.2s}
+.nnScroll>div{padding:0 6px}
+.nnScroll article>div{flex:1;min-width:0}
+.nnScroll .face{flex-shrink:0}
+.nnScroll summary{padding:6px}
+#network .nnScroll article:first-of-type b{font-size:18px}
+#network .nnScroll details p{text-align:left;border-bottom:1px dotted #9c6934;padding:5px 0}
+#network .nnScroll{height:min(100dvh - 100px,900px)}
+#network .nnBanner b{text-align:center}
+#network .nnBox input[type=range]{accent-color:var(--gold);padding:4px 0;cursor:pointer}
+#network .nnSlots button>span:not(.face){min-width:0}
+.nnPlayers .netPlayer{scroll-margin-inline:6px}
+.nnReady{gap:10px}.nnReady button{flex:none}
+#network .nnReady small{font-size:12px}
+#network .nnEvents{gap:6px}
+#network #netAudioStatus{max-width:48vw}
+@media(min-width:1051px) and (max-height:820px){
+ .nnShell{padding-top:6px;padding-bottom:6px}
+ .netTop{padding:3px 0 7px}
+ .nnWide{height:clamp(100px,20vh,166px);margin-bottom:10px}
+ .nnPanels .nnBox{gap:9px;padding:18px}
+ .nnReady{padding:10px 4px}
+ .netAvatars{height:136px}
+ .nnPanels p{line-height:1.4}
+}
+@media(max-width:1050px){
+ .nnLayout{grid-template-columns:minmax(0,1fr);gap:10px}
+ .nnPlayers .netPlayer{min-width:168px}
+ .nnMain{overflow:clip;min-width:0}
+ #network .nnScroll{height:clamp(520px,100dvh - 208px,800px)}
+ .nnBanner.nnWide{height:145px;margin-bottom:10px}
+ #network .nnBanner b{font-size:clamp(24px,6.8vw,32px)}
+ .nnReady{position:sticky;bottom:0;background:#0b1423f7;z-index:5;padding:10px 8px}
+}
+@media(max-width:600px){
+ .nnEntry section{padding:18px 14px}
+ .nnEntry .nnJoin label,.nnProfile label{flex:1}
+ .nnGate,.nnEntry{padding:18px 10px}
+ #network .nnBrand{margin-bottom:25px}
+ #network .nnGate h1{font-size:36px;margin:10px auto 20px}
+ .netTop{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;padding:0 0 7px}
+ .netTop span{font-size:16px;letter-spacing:1px;margin:auto;grid-column:1/3}
+ #network #netCopy,#network #netLink{grid-column:span 2}
+ #network #netSound,#network #netLeave{grid-row:1}
+ #network #netSound{grid-column:3}#network #netLeave{grid-column:4}
+ #network .netTop .nb{min-height:30px;padding:5px!important}
+ #network .nnReady .nb,#network .nnStage>.primary{font-size:18px;padding:8px 12px}
+ #network .nnReady strong{font-size:16px}
+ #network .nnLine{letter-spacing:0}
+ .nnScroll>div{inset:15% 13.5% 18%}
+ #network .nnScroll h1{font-size:25px}
+ #network .nnScroll h2{font-size:22px}
+ #network .nnScroll button{font-size:17px;padding:7px}
+ .nnSlots{gap:6px}
+ .nnSlots button{width:49%;justify-content:center}
+ .nnEvents button{font-size:12px;padding:7px}
+ .nnAudio{gap:9px}
+ .nnScroll article{padding:8px 0;gap:6px}
+ .nnScroll .face{width:36px;height:36px}
+ #network .nnStages button,#network .nnStages span{font-size:12px;min-width:0}
+ .netRoster{gap:6px}
+ .netRoster button span:last-child{overflow-wrap:anywhere}
+ #network .netRoster h3{font-size:16px}
+}
+
+
+#modal:has(.workshop){width:min(94vw,680px);max-height:95dvh;padding:18px 24px}
+#modal:has(.workshop) .dialogTop{margin-bottom:10px}
+#modal .workshop p{font-size:14px;margin:4px 0 10px}
+#modal .workshop .gold{margin:10px auto 0}
+#modal .workshop #rwResult:not([hidden]){display:flex;gap:6px;align-items:center;margin-top:10px;scroll-margin-bottom:18px}
+#modal .workshop #rwURL{flex:1;margin:0;min-width:0}
+#modal .workshop #rwCopy{background:#175649;color:#ffedca}
+#modal .workshop option:checked{background:#784e21;color:#fff0ca}
+#modal .workshop #rwLine{height:clamp(120px,22vh,200px)}
+@media(max-width:520px){#modal:has(.workshop){padding:14px}#modal .workshop .nnPair{grid-template-columns:1fr;gap:0}#modal .workshop button{padding:5px;font-size:14px}}

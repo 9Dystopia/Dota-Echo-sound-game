@@ -144,8 +144,8 @@ function spokenLine(row,h){
 }
 function samplesFor(h){return (h.clean||[]).filter(r=>!r.bad).slice(0,18)}
 function chameleonRows(h){return samplesFor(h).slice(0,12)}
-function cutAt(b){
- const sr=b.sampleRate,d=b.getChannelData(0),expected=b.duration*puzzle.row.ratio;
+function cutAt(b,ratio=puzzle.row.ratio){
+ const sr=b.sampleRate,d=b.getChannelData(0),expected=b.duration*ratio;
  let pos=expected,min=Infinity;
  for(let t=Math.max(.6,expected-b.duration*.18);t<Math.min(b.duration-.6,expected+b.duration*.16);t+=.01){
    let energy=0;

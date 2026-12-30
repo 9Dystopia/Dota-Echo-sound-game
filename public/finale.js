@@ -1,3 +1,4 @@
+const FINAL_TIMES=[[0,2.77],[4,3.1],[8,3.98],[12,1.9],[16,3.68],[20,2.75],[24,2.95],[28,3.97]];
 'use strict';
 let fanfares,stinger,fxGeneration=0;
 const motifs={
