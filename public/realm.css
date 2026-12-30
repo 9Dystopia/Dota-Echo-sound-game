@@ -1,0 +1,51 @@
+.en{display:inline-flex;align-items:center;gap:8px;letter-spacing:1px;font:700 18px Pixel;color:#f8c273;border-right:1px solid var(--line);padding-right:20px;margin-right:10px}
+.realm{min-height:calc(100svh - 75px);position:relative;isolation:isolate;display:flex;align-items:center;justify-content:center;flex-direction:column;padding:34px 0 35px;overflow:hidden}
+.realm:before{content:"";position:absolute;inset:0;background:linear-gradient(#060a164a,transparent 32%,transparent 64%,#090d16 100%),url(assets/thrones.png) center/100% 100% no-repeat;z-index:-2}
+.realm h1{font-size:clamp(46px,min(5.6vw,8.2vh),86px);margin:12px 0 24px;text-shadow:0 4px #785239,0 8px #18101b,0 8px 28px #000;letter-spacing:3px}
+.realm .kicker{font-size:17px;letter-spacing:3.2px}
+#sky{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated;pointer-events:none;z-index:-1}
+#motion{position:absolute;bottom:25px;right:4%;width:34px;height:34px;font:700 14px monospace;color:#939db5;border:1px solid #334057;background:#0a1120b8}
+.books{display:flex;justify-content:center;gap:clamp(8px,1.6vw,32px)}
+.scroll{position:relative;width:clamp(340px,min(29.5vw,46vh),500px);aspect-ratio:.82;background:url(assets/parchment.png) center/100% 100% no-repeat;filter:drop-shadow(0 12px 12px #010311a8);transition:transform .2s steps(4),filter .2s;--dark:#12393c;--mid:#1d5655;--light:#59a590}
+.scroll.chameleon{--dark:#371f43;--mid:#583468;--light:#9d68aa}
+.scroll:hover{transform:translateY(-6px);filter:drop-shadow(0 16px 14px #010311af) brightness(1.04)}
+.ink{position:absolute;inset:16% 17.5% 20%;display:flex;align-items:center;justify-content:space-evenly;flex-direction:column;color:#492611;text-align:center}
+.ink img{height:24%;filter:drop-shadow(0 3px 0 #7f522329);image-rendering:pixelated}
+.ink h2{font:700 clamp(29px,min(2.75vw,4.4vh),48px)/1 Pixel;color:#371d15;text-shadow:0 2px #ffeaab}
+.engrave{width:84%;display:flex;align-items:center;gap:8px;color:#9e5f32;font-size:10px}.engrave:before,.engrave:after{content:"";background:linear-gradient(to right,transparent,#9d5a2e);flex:1;height:1px}.engrave:after{transform:rotate(180deg)}
+.ink p{font-size:clamp(14px,min(1.12vw,1.89vh),19px);line-height:1.35;text-wrap:balance;font-weight:600;min-height:4.05em;display:flex;align-items:center;justify-content:center}
+.ink strong{color:#814629;font:700 clamp(16px,min(1.26vw,2.2vh),22px) Pixel}
+.ink button{font:700 clamp(21px,min(1.85vw,2.9vh),30px) Pixel;letter-spacing:.5px;width:84%;height:16%;color:#fff1c4;clip-path:var(--cut);text-shadow:0 2px 1px #0006;background:linear-gradient(var(--dark) 5%,var(--light) 5% 10%,var(--mid) 10% 86%,var(--dark) 86%);box-shadow:inset 3px 0 var(--dark),inset -3px 0 var(--dark);padding-bottom:3px}
+.ink button:before,.ink button:after{content:"◆";font:12px Golos;color:#fbd687;position:absolute;left:9%}.ink button:after{left:auto;right:9%}.ink button:hover,.ink button:focus-visible{filter:brightness(1.28);color:#fff!important}.ink button:active{transform:translateY(3px)}
+.rounds{margin:5px 15px 24px;text-align:center;font:700 19px Pixel;letter-spacing:.2px;color:#ffe2a7;text-shadow:0 2px 5px #000}.rounds b{font:12px Golos;margin:0 10px;color:#fab456}
+.home-actions{display:flex;gap:29px;font-weight:600;font-size:15px;color:#e0e5f1}.home-actions svg{color:var(--gold)}.statusline{font-size:13px;color:#b0b9cc;text-align:center;margin-top:17px;padding:0 40px}
+.arena{background-image:linear-gradient(180deg,#05091259 0%,#080f211f 50%,#090d16 100%),url(assets/thrones.png)}
+.choice.single{max-width:365px}#quotation{max-width:700px;min-height:110px;margin:10px 0;display:flex;align-items:center;text-align:center;font-size:clamp(21px,2.4vw,32px);font-weight:600;text-shadow:0 2px 6px #000;max-width:min(650px,64%)}
+#leave{color:#eee;position:absolute;top:20px;left:4%;font-size:14px;background:#0c1425be;border:1px solid #374459;padding:7px 14px}#leave:hover{color:#ffd681}
+#body details{margin:12px 0}#body summary{cursor:pointer;color:#ffcb74}#body #action{margin:12px 0}#samples{height:min(32vh,310px)}#find{margin:4px 0}
+#body .row a{color:#e8bc71}#body .row small{white-space:nowrap}
+.paperRules{background:transparent url(assets/parchment.png) center/100% 100% no-repeat;box-shadow:none;border:0;width:min(620px,100vw);padding:105px min(11vw,112px) 135px;color:#3a221b;max-height:98svh;filter:drop-shadow(0 8px 20px #0008)}
+.paperRules .dialogTop{margin-bottom:6px}.paperRules .dialogTop h2,.paperRules #close,.paperRules #body{color:#391e10}.paperRules #close:hover{color:#952323}.paperRules #body h3{margin-top:10px;color:#803f20}.paperRules #body{line-height:1.38;font-size:15px}
+#board[hidden]~*{display:none}
+@media(max-width:1150px){.realm:before{background-size:100% 100%,100% 86%}.realm{min-height:calc(100svh - 67px)}.scroll{width:min(35vw,385px)}.ink p{font-size:14px}.realm h1{font-size:54px}.ink h2{font-size:31px}}
+@media(max-width:910px){.realm:before{background-size:100% 100%,100% 75%;background-position:center,center 26%;background-color:#0b1327}.scroll{width:40.5vw}.ink p{font-size:13px}.ink h2{font-size:28px}.realm h1{font-size:46px}.ink strong{font-size:15px}.rounds{font-size:17px}.realm{min-height:calc(100svh - 98px)}.en{padding-right:12px}}
+@media(max-width:740px){.realm{justify-content:flex-start;min-height:calc(100svh - 95px);padding:26px 0 32px}.realm:before{background-size:100% 100%,100% auto;background-position:center,center top;background-image:linear-gradient(transparent 0%,transparent 25vw,var(--bg) 51vw),url(assets/thrones.png)}.realm h1{margin:10px 0 10px;font-size:clamp(29px,6vw,42px);letter-spacing:.4px}.realm .kicker{font-size:12px;letter-spacing:1px}.realm .kicker:before,.realm .kicker:after{width:35px}
+.books{width:min(100%,580px);flex-direction:column;align-items:center;margin-top:clamp(36px,10vw,72px);gap:3px}
+.scroll{width:min(98vw,475px);height:289px;aspect-ratio:auto}.ink{inset:16.5% 17% 20%;display:grid;grid-template-columns:24% 1fr;grid-template-rows:30% 33% 12% 25%;column-gap:8px}.ink img{height:46px;max-width:100%}.ink h2{font-size:clamp(24px,7.5vw,31px);text-align:left}.ink p,.ink strong,.ink button{grid-column:1/-1;min-height:0}.ink p{font-size:14px}.ink button{height:36px;width:76%;margin:auto}.engrave{display:none}.ink strong{font-size:16px}
+.rounds{font-size:15px;margin:0 18px 17px}.home-actions{font-size:13px;gap:14px}.home-actions button{gap:5px}.home-actions i svg{width:15px;height:15px}.statusline{padding:0 50px}#motion{bottom:16px;right:10px}.paperRules{width:100vw;padding:98px 17vw 130px}.paperRules #body{font-size:14px}#leave{position:static;font-size:12px;margin-bottom:12px;background:#060e1fcc;padding:5px 12px}.en{font-size:15px;gap:6px}.arena{background-size:100% 100%,100% 66%}#quotation{font-size:19px;max-width:80%}
+}
+@media(max-height:660px){.paperRules{background:#eabe77;padding:24px 28px;border:4px double #613a1e;width:min(500px,94vw)}}
+
+.fileStats{font-size:13px;white-space:pre-wrap;color:#e7ca95}
+.pickFace{position:relative;isolation:isolate}.pickFace:after{content:'+';position:absolute;right:-4px;bottom:-3px;color:#f2c379;background:#162239;line-height:12px;font-weight:700;padding:0 2px;border:1px solid #695131}
+.pickFace:hover{outline:1px solid var(--gold)}.pickFace:has(img):after{opacity:0}.pickFace:has(img):hover:after{opacity:1}
+#samples a.small{white-space:nowrap}#samples .row strong{overflow-wrap:anywhere}
+#extra #saveRiddle{font-size:14px;text-decoration:underline;text-underline-offset:3px}
+#body #action>.gold{margin:10px 0}
+#body .row .icon{flex:none}
+@media(max-width:490px){#samples .row{gap:6px}#samples .row strong{font-size:12px}#samples .row small{font-size:10px}#samples .row .small{font-size:11px}#samples .row .icon{width:24px}.fileStats{font-size:11px}}
+@media(max-width:360px){#samples .row small{display:none}.home-actions{font-size:12px;gap:9px}}
+@media(max-height:790px) and (min-width:1000px){.realm{padding:22px 0 18px}.realm h1{margin:6px 0 15px}.rounds{margin:0 auto 16px}.statusline{margin-top:11px}}
+@media(min-width:741px) and (max-width:1150px){.realm:before{background-size:100% 100%,100% 100%}}
+@media(min-width:641px) and (max-width:740px){.arena{background-size:100% 100%,100% 86%}}
+

@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0a0d17">
+<title>Dota Echo · Угадай героев</title>
+<link rel="icon" href="assets/mark.svg">
+<link rel="stylesheet" href="style.css">
+<script src="english.js" defer></script>
+<script src="data/heroes.js" defer></script>
+<script src="collection/index.js" defer></script>
+<script src="disk.js" defer></script>
+<script src="icons.js" defer></script>
+<link rel="stylesheet" href="realm.css">
+<script src="catalog.js" defer></script>
+<script src="imports.js" defer></script>
+<script src="archive.js" defer></script>
+<script src="voice.js" defer></script>
+<link rel="stylesheet" href="trials.css">
+<link rel="stylesheet" href="arcade.css">
+<script src="quality.js" defer></script>
+
+<script src="modes.js" defer></script>
+<script src="challenge.js" defer></script>
+<script src="arcade.js" defer></script>
+<script src="riddle.js" defer></script>
+<link rel="stylesheet" href="ledger.css">
+<script src="finale.js" defer></script>
+<script src="ledger.js" defer></script>
+<script src="echo.js" defer></script>
+</head>
+<body>
+<header>
+ <div class="wrap head">
+  <a class="logo" href="./index.html" aria-label="Dota Echo"><img src="assets/mark.svg" alt=""><span>DOTA <b>ECHO</b></span></a>
+  <nav aria-label="Режим">
+   <button id="game" class="on"><i data-icon="swords"></i>Режимы</button>
+   <button id="create"><i data-icon="quill"></i>Своя загадка</button>
+   <button id="library"><i data-icon="book"></i>Библиотека</button>
+  </nav>
+  <div class="tools">
+   <span class="en" title="Английская озвучка"><i data-icon="wave"></i> EN</span>
+   <button id="music" class="icon" aria-label="Фоновая музыка" title="Фоновая музыка">♫</button><div class="vol"><button id="sound" class="icon" aria-label="Громкость" aria-expanded="false" title="Громкость"><i data-icon="volume"></i></button>
+    <div id="mixer" hidden><button id="mute" class="icon" aria-label="Выключить звук"></button><input id="volume" type="range" min="0" max="100" aria-label="Громкость"></div>
+   </div>
+   <button id="help" class="icon" aria-label="Как играть" title="Как играть"><i data-icon="help"></i></button>
+  </div>
+ </div>
+</header>
+<main>
+  <section class="realm" id="menu">
+    <canvas id="sky" aria-hidden="true"></canvas>
+    <div class="kicker">Викторина по Dota 2</div>
+    <h1>Угадай героя</h1>
+    <div class="books">
+      <div id="deck" aria-label="Выбор режима"></div><article class="scroll classic" id="preview">
+        <div class="ink">
+          <div id="previewArt"></div>
+          <h2 id="previewName">Классика</h2>
+          <div class="engrave">◆</div>
+          <p id="previewDesc">Услышь оригинальную реплику и угадай, кто её произнёс.</p>
+          <strong id="previewReward">1 герой · 1 очко</strong>
+          <button id="begin" data-mode="classic">Играть</button>
+        </div>
+      </article>
+      <template><article class="scroll chameleon">
+        <div class="ink">
+          <img src="assets/lizard.svg" alt="">
+          <h2>Хамелеон</h2>
+          <div class="engrave">◆</div>
+          <p>Фраза одного героя звучит голосом другого. Угадай обоих.</p>
+          <strong>2 героя · 2 очка</strong>
+          <button data-mode="chameleon">Играть</button>
+        </div>
+      </article></template>
+    </div>
+    <div class="rounds">8 режимов <b>◆</b> 128 героев</div>
+    <div class="home-actions"><button id="invitation">Загадка друга</button><button id="rules"><i data-icon="book"></i>Правила игры</button><button id="practice"><i data-icon="quill"></i>Разминка по тексту</button></div>
+    <div class="statusline" id="collection"></div>
+    <button id="motion" title="Остановить анимацию" aria-label="Остановить анимацию">Ⅱ</button>
+  </section>
+  <div id="board" hidden>
+ <section class="arena" aria-labelledby="title">
+  <button id="leave">‹ Режимы</button>
+  <div class="kicker"><span id="round"></span></div>
+  <h1 id="title">Угадай героев</h1>
+  <div id="quotation" hidden></div><div class="wave">
+   <div class="bars left" aria-hidden="true"></div>
+   <button id="play" aria-label="Прослушать фразу" title="Прослушать фразу (Пробел)">
+    <svg viewBox="0 0 48 48" aria-hidden="true" shape-rendering="crispEdges">
+     <path id="edge" d="M16 0h16v2h5v2h4v3h3v4h2v5h2v16h-2v5h-2v4h-3v3h-4v2h-5v2H16v-2h-5v-2H7v-3H4v-4H2v-5H0V16h2v-5h2V7h3V4h4V2h5Z" fill="#fdc568"/>
+     <use href="#edge" transform="translate(1.5 1.5) scale(.9375)" style="filter:brightness(.22)"/>
+     <g transform="translate(4 4) scale(.83333)">
+      <path fill="#a44d19" d="M16 0h16v2h5v2h4v3h3v4h2v5h2v16h-2v5h-2v4h-3v3h-4v2h-5v2H16v-2h-5v-2H7v-3H4v-4H2v-5H0V16h2v-5h2V7h3V4h4V2h5Z"/>
+      <path fill="#ffaf42" d="M16 0h16v2h5v2h4v3h3v4h2v5h2v13h-2v5h-2v4h-3v3h-4v2h-5v2H16v-2h-5v-2H7v-3H4v-4H2v-5H0V16h2v-5h2V7h3V4h4V2h5Z"/>
+      <path fill="#ffe19a" d="M16 0h16v2h5v2h4v3h3v4h2v5h-2v-4h-3V9h-3V7h-4V5h-5V4H16v2h-4v2H9v3H6v4H4v4H1v-5h1v-3h2V7h3V4h4V2h5Z"/>
+      <path fill="#ffc160" d="M16 5h16v2h5v2h3v3h2v3h2v4h2v4H2v-4h2v-4h2v-4h3V9h3V7h4Z"/>
+     </g>
+     <path class="triangle" d="M19 14h3v2h3v2h3v2h3v2h3v4h-3v2h-3v2h-3v2h-3v2h-3Z" fill="#29190f"/>
+     <path class="stop" d="M17 17h14v14H17Z" fill="#29190f"/>
+    </svg>
+   </button>
+   <div class="bars right" aria-hidden="true"></div>
+  </div>
+  <div id="caption" aria-live="polite"></div>
+  <div id="ladder" hidden></div><div id="special" hidden></div><div class="choice">
+   <div class="slot" id="s0"><button class="target" data-target="0"></button><button class="remove" aria-label="Убрать автора фразы" data-remove="0"><i data-icon="x"></i></button></div>
+   <button id="swap" class="icon" title="Поменять местами" aria-label="Поменять местами"><i data-icon="swap"></i></button>
+   <div class="slot" id="s1"><button class="target" data-target="1"></button><button class="remove" aria-label="Убрать голос" data-remove="1"><i data-icon="x"></i></button></div>
+  </div>
+  <div class="actions">
+   <button id="hint"><i data-icon="bulb"></i><span>Подсказка</span></button>
+   <button class="gold" id="check">Проверить</button>
+   <button id="skip"><span>Пропустить</span><i data-icon="skip"></i></button>
+  </div>
+  <div id="extra" hidden></div>
+ </section>
+ <section class="wrap roster">
+  <div class="toolbar">
+   <h2>Герои <small id="count"></small></h2>
+   <div class="score" id="score"></div>
+   <span class="rule"></span>
+   <label class="search"><i data-icon="search"></i><input type="search" id="search" placeholder="Поиск героя" autocomplete="off" aria-label="Поиск героя"><kbd>/</kbd></label>
+   <div class="layouts">
+    <button id="grid" aria-label="Значки" title="Значки"><i data-icon="grid"></i></button>
+    <button id="list" aria-label="Список" title="Список"><i data-icon="list"></i></button>
+   </div>
+  </div>
+  <div id="notice" hidden></div>
+  <div id="teams"></div>
+  <div id="empty" hidden>Герой не найден. <button class="link" id="reset">Сбросить поиск</button></div>
+ </section>
+  </div>
+</main>
+<script src="sprites.js" defer></script><script src="realm.js" defer></script>
+<footer class="wrap"><span>DOTA ECHO <b>◆</b> Фанатская викторина по Dota 2</span><button class="link" id="files">Импорт</button><button class="link" id="sources">Источники</button></footer>
+<div id="tooltip" hidden></div>
+<div id="message" hidden role="status"></div>
+<div id="dock" hidden><button id="toTop"></button><button id="quickCheck" class="gold">Проверить</button></div>
+<dialog id="modal" aria-labelledby="modalTitle"><div class="dialogTop"><h2 id="modalTitle"></h2><button class="icon" id="close" aria-label="Закрыть"><i data-icon="x"></i></button></div><div id="body"></div></dialog>
+</body>
+</html>
+
